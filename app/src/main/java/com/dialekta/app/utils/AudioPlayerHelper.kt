@@ -92,3 +92,5 @@ class AudioPlayerHelper(private val context: Context) {
         stop()
     }
 }
+
+// Sincronizacion de hilos para reproduccion multimedia
