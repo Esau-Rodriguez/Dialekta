@@ -11,3 +11,5 @@ data class Usuario(
     val racha: Int,
     val rol: String
 )
+
+// Definicion del perfil principal
