@@ -117,3 +117,5 @@ object DatosEjemplo {
             ?: ejercicios.first { it.leccion_id == leccionId }
 }
 // Archivo actualizado por Adiel en rama adiel 
+
+// Refactorizacion de constantes
