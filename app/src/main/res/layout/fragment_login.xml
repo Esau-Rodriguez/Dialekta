@@ -34,3 +34,5 @@
         </LinearLayout>
     </androidx.core.widget.NestedScrollView>
 </LinearLayout>
+
+<!-- Rediseño de campos de entrada y colores -->
