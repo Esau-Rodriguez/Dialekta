@@ -30,3 +30,5 @@ abstract class AppDatabase : RoomDatabase() {
         }
     }
 }
+
+// Validacion de esquema
