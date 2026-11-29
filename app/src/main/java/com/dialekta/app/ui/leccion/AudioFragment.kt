@@ -83,3 +83,5 @@ class AudioFragment : Fragment(R.layout.fragment_audio) {
         super.onDestroyView()
     }
 }
+
+// Manejo de ciclos de vida del MediaPlayer
