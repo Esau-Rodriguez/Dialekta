@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:fitsSystemWindows="true">
+    <androidx.core.widget.NestedScrollView android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="@dimen/margen">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+                <com.google.android.material.button.MaterialButton android:id="@+id/btn_atras" android:layout_width="@dimen/tacto" android:layout_height="@dimen/tacto" style="@style/Dialekta.Icono" android:contentDescription="@string/desc_btn_atras" app:icon="@drawable/ic_atras" app:iconGravity="textStart" />
+                <TextView android:id="@+id/tv_encabezado" android:layout_width="@dimen/cero" android:layout_height="wrap_content" style="@style/Dialekta.Subtitulo" android:layout_weight="1" />
+            </LinearLayout>
+            <ImageView android:id="@+id/img_logo" android:layout_width="@dimen/avatar" android:layout_height="@dimen/avatar" android:src="@drawable/logo_dialekta" android:scaleType="fitCenter" android:layout_gravity="center" android:contentDescription="@string/desc_img_logo" />
+            <TextView android:id="@+id/tv_sello_registro" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Dialekta.Insignia" android:text="@string/tv_sello_registro" android:gravity="center" />
+            <TextView android:id="@+id/tv_registro" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Dialekta.Titulo" android:text="@string/tv_registro" android:gravity="center" android:layout_marginTop="@dimen/separacion" />
+            <TextView android:id="@+id/tv_registro_ayuda" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Dialekta.Nota" android:text="@string/tv_registro_ayuda" android:gravity="center" />
+            <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Dialekta.Tarjeta" app:cardBackgroundColor="@color/superficie" android:layout_marginTop="@dimen/separacion">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="@dimen/tarjeta_pad">
+                    <TextView android:id="@+id/tv_label_et_nombre" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Dialekta.Etiqueta" android:text="@string/label_registro_nombre" android:layout_marginTop="@dimen/separacion" />
+                    <com.google.android.material.textfield.TextInputLayout android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Dialekta.Campo" app:hintEnabled="false" app:startIconDrawable="@drawable/ic_usuario">
+                        <com.google.android.material.textfield.TextInputEditText android:id="@+id/et_nombre" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textCapWords" android:hint="@string/hint_et_nombre" android:singleLine="true" android:minHeight="@dimen/tacto" />
+                    </com.google.android.material.textfield.TextInputLayout>
+                    <TextView android:id="@+id/tv_label_et_correo" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Dialekta.Etiqueta" android:text="@string/label_registro_correo" android:layout_marginTop="@dimen/separacion" />
+                    <com.google.android.material.textfield.TextInputLayout android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Dialekta.Campo" app:hintEnabled="false" app:startIconDrawable="@drawable/ic_correo">
+                        <com.google.android.material.textfield.TextInputEditText android:id="@+id/et_correo" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textEmailAddress" android:hint="@string/hint_et_correo" android:singleLine="true" android:minHeight="@dimen/tacto" />
+                    </com.google.android.material.textfield.TextInputLayout>
+                    <TextView android:id="@+id/tv_label_et_password" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Dialekta.Etiqueta" android:text="@string/label_registro_password" android:layout_marginTop="@dimen/separacion" />
+                    <com.google.android.material.textfield.TextInputLayout android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Dialekta.Campo" app:hintEnabled="false" app:startIconDrawable="@drawable/ic_candado" app:endIconMode="password_toggle">
+                        <com.google.android.material.textfield.TextInputEditText android:id="@+id/et_password" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textPassword" android:hint="@string/hint_registro_password" android:singleLine="true" android:minHeight="@dimen/tacto" />
+                    </com.google.android.material.textfield.TextInputLayout>
+                    <TextView android:id="@+id/tv_label_et_confirmar_password" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Dialekta.Etiqueta" android:text="@string/label_et_confirmar_password" android:layout_marginTop="@dimen/separacion" />
+                    <com.google.android.material.textfield.TextInputLayout android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Dialekta.Campo" app:hintEnabled="false" app:startIconDrawable="@drawable/ic_candado" app:endIconMode="password_toggle">
+                        <com.google.android.material.textfield.TextInputEditText android:id="@+id/et_confirmar_password" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textPassword" android:hint="@string/hint_et_confirmar_password" android:singleLine="true" android:minHeight="@dimen/tacto" />
+                    </com.google.android.material.textfield.TextInputLayout>
+                    <TextView android:id="@+id/tv_reglas" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Dialekta.Nota" android:text="@string/tv_reglas" android:layout_marginTop="@dimen/separacion" />
+                    <com.google.android.material.button.MaterialButton android:id="@+id/btn_crear" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Dialekta.Boton" android:text="@string/btn_crear" android:layout_marginTop="@dimen/separacion" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <TextView android:id="@+id/tv_divisor_registro" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Dialekta.Nota" android:text="@string/tv_divisor_registro" android:gravity="center" android:layout_marginTop="@dimen/separacion" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/btn_google" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Dialekta.Blanco" android:text="@string/fragment_registro_btn_google" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/btn_invitado" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Dialekta.Texto" android:text="@string/fragment_registro_btn_invitado" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/btn_login" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Dialekta.Texto" android:text="@string/fragment_registro_btn_login" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>
