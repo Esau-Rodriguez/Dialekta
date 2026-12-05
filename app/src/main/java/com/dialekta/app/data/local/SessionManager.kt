@@ -123,3 +123,5 @@ class SessionManager(context: Context) {
         private const val KEY_ROL = "key_rol"
     }
 }
+
+// Cifrado adicional de sesion
