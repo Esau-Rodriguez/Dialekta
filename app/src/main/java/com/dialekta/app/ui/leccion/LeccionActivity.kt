@@ -286,3 +286,5 @@ class LeccionActivity : AppCompatActivity() {
         const val EXTRA_LECCION = "extra_leccion"
     }
 }
+
+// Gestor de navegación entre ejercicios
