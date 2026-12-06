@@ -1,0 +1,323 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:background="@color/fondo"
+    android:orientation="vertical">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/margen">
+
+            <!-- Top Header Row -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_atras"
+                    style="@style/Dialekta.Icono"
+                    android:layout_width="@dimen/tacto"
+                    android:layout_height="@dimen/tacto"
+                    android:contentDescription="@string/desc_btn_atras"
+                    app:icon="@drawable/ic_atras"
+                    app:iconGravity="textStart" />
+
+                <TextView
+                    android:id="@+id/tv_encabezado"
+                    style="@style/Dialekta.Subtitulo"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/tv_encabezado" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_guardar_top"
+                    style="@style/Dialekta.Boton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="40dp"
+                    android:text="Guardar"
+                    android:textSize="13sp" />
+            </LinearLayout>
+
+            <!-- Profile Picture Card -->
+            <com.google.android.material.card.MaterialCardView
+                style="@style/Dialekta.Tarjeta"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/separacion"
+                app:cardBackgroundColor="@color/superficie">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_horizontal"
+                    android:orientation="vertical"
+                    android:padding="@dimen/tarjeta_pad">
+
+                    <com.google.android.material.imageview.ShapeableImageView
+                        android:id="@+id/img_perfil"
+                        android:layout_width="@dimen/avatar"
+                        android:layout_height="@dimen/avatar"
+                        android:contentDescription="@string/desc_img_perfil"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/ic_perfil"
+                        app:shapeAppearanceOverlay="@style/Dialekta.Circular" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btn_foto"
+                        style="@style/Dialekta.Texto"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/btn_foto" />
+
+                    <TextView
+                        android:id="@+id/tv_verificado"
+                        style="@style/Dialekta.Insignia"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:text="@string/tv_verificado" />
+
+                    <TextView
+                        android:id="@+id/tv_foto_ayuda"
+                        style="@style/Dialekta.Nota"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/separacion"
+                        android:gravity="center"
+                        android:text="@string/tv_foto_ayuda" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/separacion"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btn_camara"
+                            style="@style/Dialekta.Blanco"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="@string/btn_camara" />
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btn_galeria"
+                            style="@style/Dialekta.Blanco"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="@string/btn_galeria" />
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btn_glifos"
+                            style="@style/Dialekta.Texto"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="Glifos" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Personal Info Section -->
+            <TextView
+                style="@style/Dialekta.Subtitulo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="Información Personal" />
+
+            <com.google.android.material.card.MaterialCardView
+                style="@style/Dialekta.Tarjeta"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/separacion"
+                app:cardBackgroundColor="@color/superficie">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="@dimen/tarjeta_pad">
+
+                    <TextView
+                        style="@style/Dialekta.Etiqueta"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="NOMBRE COMPLETO" />
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        style="@style/Dialekta.Campo"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        app:hintEnabled="false">
+
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/et_nombre"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:hint="Ej. Tajin Morales"
+                            android:inputType="textPersonName"
+                            android:minHeight="@dimen/tacto"
+                            android:singleLine="true" />
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <TextView
+                        style="@style/Dialekta.Etiqueta"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/separacion"
+                        android:text="NOMBRE DE USUARIO" />
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        style="@style/Dialekta.Campo"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        app:hintEnabled="false">
+
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/et_usuario"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:hint="@string/hint_et_usuario"
+                            android:inputType="text"
+                            android:minHeight="@dimen/tacto"
+                            android:singleLine="true" />
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <TextView
+                        style="@style/Dialekta.Etiqueta"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/separacion"
+                        android:text="CORREO ELECTRÓNICO" />
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        style="@style/Dialekta.Campo"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        app:hintEnabled="false">
+
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/et_correo"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:hint="@string/hint_et_correo"
+                            android:inputType="textEmailAddress"
+                            android:minHeight="@dimen/tacto"
+                            android:singleLine="true" />
+                    </com.google.android.material.textfield.TextInputLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Security Section -->
+            <TextView
+                style="@style/Dialekta.Subtitulo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="Seguridad y Acceso" />
+
+            <com.google.android.material.card.MaterialCardView
+                style="@style/Dialekta.Tarjeta"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/separacion"
+                app:cardBackgroundColor="@color/superficie">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="@dimen/tarjeta_pad">
+
+                    <TextView
+                        style="@style/Dialekta.Etiqueta"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="NUEVA CONTRASEÑA" />
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        style="@style/Dialekta.Campo"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        app:endIconMode="password_toggle"
+                        app:hintEnabled="false">
+
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/et_password"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:hint="••••••••"
+                            android:inputType="textPassword"
+                            android:minHeight="@dimen/tacto"
+                            android:singleLine="true" />
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <TextView
+                        style="@style/Dialekta.Etiqueta"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/separacion"
+                        android:text="CONFIRMAR CONTRASEÑA" />
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        style="@style/Dialekta.Campo"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        app:endIconMode="password_toggle"
+                        app:hintEnabled="false">
+
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/et_confirmar_password"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:hint="••••••••"
+                            android:inputType="textPassword"
+                            android:minHeight="@dimen/tacto"
+                            android:singleLine="true" />
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <TextView
+                        style="@style/Dialekta.Nota"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/separacion"
+                        android:text="@string/tv_reglas" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Bottom Actions -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_guardar"
+                style="@style/Dialekta.Boton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:text="@string/btn_guardar" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_descartar"
+                style="@style/Dialekta.Texto"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="@string/btn_descartar" />
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>
