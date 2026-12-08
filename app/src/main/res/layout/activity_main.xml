@@ -8,3 +8,5 @@
     <androidx.fragment.app.FragmentContainerView android:id="@+id/nav_main" android:layout_width="match_parent" android:layout_height="@dimen/cero" android:name="androidx.navigation.fragment.NavHostFragment" app:defaultNavHost="true" app:navGraph="@navigation/nav_main" android:layout_weight="1" />
     <com.google.android.material.bottomnavigation.BottomNavigationView android:id="@+id/nav_inferior" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@color/superficie" app:labelVisibilityMode="labeled" app:menu="@menu/menu_inferior" />
 </LinearLayout>
+
+<!-- Adaptacion responsive del menu de navegacion -->
