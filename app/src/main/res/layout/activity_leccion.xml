@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:paddingHorizontal="@dimen/tarjeta_pad">
+        <com.google.android.material.button.MaterialButton android:id="@+id/btn_cerrar" android:layout_width="@dimen/tacto" android:layout_height="@dimen/tacto" style="@style/Dialekta.Icono" android:contentDescription="@string/desc_btn_cerrar" app:icon="@drawable/ic_cerrar" app:iconGravity="textStart" />
+        <com.google.android.material.progressindicator.LinearProgressIndicator android:id="@+id/barra_progreso" android:layout_width="@dimen/cero" android:layout_height="wrap_content" android:layout_weight="1" android:max="5" android:contentDescription="@string/desc_progreso" app:trackThickness="@dimen/grosor" app:trackCornerRadius="@dimen/grosor" />
+        <TextView android:id="@+id/tv_vidas" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Dialekta.Insignia" android:text="@string/tv_vidas" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/btn_perfil" android:layout_width="@dimen/tacto" android:layout_height="@dimen/tacto" style="@style/Dialekta.Icono" android:contentDescription="@string/desc_btn_perfil" app:icon="@drawable/ic_usuario" app:iconGravity="textStart" />
+    </LinearLayout>
+    <androidx.fragment.app.FragmentContainerView android:id="@+id/nav_leccion" android:layout_width="match_parent" android:layout_height="@dimen/cero" android:name="androidx.navigation.fragment.NavHostFragment" app:defaultNavHost="true" app:navGraph="@navigation/nav_leccion" android:layout_weight="1" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="@dimen/margen" android:background="@color/fondo">
+        <com.google.android.material.button.MaterialButton android:id="@+id/btn_accion" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Dialekta.Boton" android:text="@string/btn_accion" />
+    </LinearLayout>
+</LinearLayout>

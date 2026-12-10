@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical">
+    <androidx.core.widget.NestedScrollView android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="@dimen/margen">
+            <TextView android:id="@+id/tv_audio" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Dialekta.Titulo" android:text="@string/tv_audio" />
+            <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Dialekta.Tarjeta" app:cardBackgroundColor="@color/gris_fondo" android:layout_marginTop="@dimen/separacion">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="@dimen/tarjeta_pad">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center">
+                        <com.google.android.material.button.MaterialButton android:id="@+id/btn_escuchar" android:layout_width="@dimen/tacto" android:layout_height="@dimen/tacto" style="@style/Dialekta.Audio" android:contentDescription="@string/desc_btn_escuchar" app:icon="@drawable/ic_audio" app:iconGravity="textStart" />
+                        <TextView android:id="@+id/tv_audio_variante" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Dialekta.Nota" android:text="@string/tv_audio_variante" android:gravity="center" android:layout_marginTop="@dimen/separacion" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <RadioGroup android:id="@+id/rg_opciones" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/separacion">
+                <com.google.android.material.radiobutton.MaterialRadioButton android:id="@+id/rb_opcion_1" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Dialekta.Opcion" android:layout_marginTop="@dimen/separacion" android:padding="@dimen/tarjeta_pad" android:background="@drawable/fondo_opcion" />
+                <com.google.android.material.radiobutton.MaterialRadioButton android:id="@+id/rb_opcion_2" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Dialekta.Opcion" android:layout_marginTop="@dimen/separacion" android:padding="@dimen/tarjeta_pad" android:background="@drawable/fondo_opcion" />
+                <com.google.android.material.radiobutton.MaterialRadioButton android:id="@+id/rb_opcion_3" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Dialekta.Opcion" android:layout_marginTop="@dimen/separacion" android:padding="@dimen/tarjeta_pad" android:background="@drawable/fondo_opcion" />
+            </RadioGroup>
+            <TextView android:id="@+id/tv_curiosidad" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Dialekta.Nota" android:text="@string/tv_curiosidad" android:background="@drawable/fondo_gris" android:padding="@dimen/tarjeta_pad" android:layout_marginTop="@dimen/separacion" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

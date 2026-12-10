@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+    <androidx.core.widget.NestedScrollView android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="@dimen/margen">
+            <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Dialekta.Tarjeta" app:cardBackgroundColor="@color/melocoton" android:layout_marginTop="@dimen/separacion">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="@dimen/tarjeta_pad">
+                    <TextView android:id="@+id/tv_pregunta" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Dialekta.Etiqueta" android:text="@string/tv_pregunta" />
+                    <TextView android:id="@+id/tv_significado" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Dialekta.Subtitulo" android:text="@string/tv_significado" android:layout_marginTop="@dimen/separacion" />
+                    <TextView android:id="@+id/tv_totonaco" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Dialekta.Cuerpo" android:layout_marginTop="@dimen/separacion" />
+                    <com.google.android.material.button.MaterialButton android:id="@+id/btn_escuchar" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Dialekta.Suave" android:text="@string/fragment_significado_btn_escuchar" android:layout_marginTop="@dimen/separacion" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <RadioGroup android:id="@+id/rg_opciones" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/separacion">
+                <com.google.android.material.radiobutton.MaterialRadioButton android:id="@+id/rb_opcion_1" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Dialekta.Opcion" android:layout_marginTop="@dimen/separacion" android:padding="@dimen/tarjeta_pad" android:background="@drawable/fondo_opcion" />
+                <com.google.android.material.radiobutton.MaterialRadioButton android:id="@+id/rb_opcion_2" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Dialekta.Opcion" android:layout_marginTop="@dimen/separacion" android:padding="@dimen/tarjeta_pad" android:background="@drawable/fondo_opcion" />
+                <com.google.android.material.radiobutton.MaterialRadioButton android:id="@+id/rb_opcion_3" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Dialekta.Opcion" android:layout_marginTop="@dimen/separacion" android:padding="@dimen/tarjeta_pad" android:background="@drawable/fondo_opcion" />
+            </RadioGroup>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>
