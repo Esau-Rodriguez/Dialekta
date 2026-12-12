@@ -38,3 +38,5 @@ interface ModuloDao {
     @Query("DELETE FROM modules")
     suspend fun clearModules()
 }
+
+// Queries adicionales para reportes
