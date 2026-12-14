@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/principal" android:icon="@drawable/ic_ruta" android:title="@string/menu_ruta" />
+    <item android:id="@+id/perfil" android:icon="@drawable/ic_perfil" android:title="@string/menu_perfil" />
+</menu>

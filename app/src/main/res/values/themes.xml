@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Dialekta" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/rojo</item>
+        <item name="colorPrimaryVariant">@color/rojo_oscuro</item>
+        <item name="colorOnPrimary">@color/blanco</item>
+        <item name="colorSecondary">@color/verde</item>
+        <item name="colorOnSecondary">@color/blanco</item>
+        <item name="colorSurface">@color/superficie</item>
+        <item name="colorOnSurface">@color/tinta</item>
+        <item name="android:windowBackground">@color/fondo</item>
+        <item name="android:statusBarColor">@color/fondo</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">@color/superficie</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+
+    <style name="Dialekta.Cuerpo" parent="">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textColor">@color/tinta</item>
+        <item name="android:textSize">@dimen/cuerpo</item>
+    </style>
+
+    <style name="Dialekta.Titulo" parent="Dialekta.Cuerpo">
+        <item name="android:fontFamily">@font/epilogue</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">@dimen/titulo</item>
+        <item name="android:letterSpacing">-0.02</item>
+    </style>
+
+    <style name="Dialekta.Subtitulo" parent="Dialekta.Titulo">
+        <item name="android:textSize">@dimen/subtitulo</item>
+    </style>
+
+    <style name="Dialekta.Dato" parent="Dialekta.Cuerpo">
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/verde</item>
+    </style>
+
+    <style name="Dialekta.Etiqueta" parent="Dialekta.Dato">
+        <item name="android:textSize">@dimen/etiqueta</item>
+        <item name="android:letterSpacing">0.04</item>
+    </style>
+
+    <style name="Dialekta.Error" parent="Dialekta.Cuerpo">
+        <item name="android:textColor">@color/rojo</item>
+    </style>
+
+    <style name="Dialekta.Boton" parent="Widget.MaterialComponents.Button">
+        <item name="android:minHeight">52dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textSize">16sp</item>
+        <item name="cornerRadius">16dp</item>
+        <item name="elevation">2dp</item>
+    </style>
+
+    <style name="Dialekta.Secundario" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="android:minHeight">52dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textSize">16sp</item>
+        <item name="cornerRadius">16dp</item>
+        <item name="strokeColor">@color/borde</item>
+        <item name="strokeWidth">2dp</item>
+    </style>
+
+    <style name="Dialekta.Carta" parent="Dialekta.Secundario">
+        <item name="android:minHeight">@dimen/carta_alto</item>
+        <item name="android:textSize">@dimen/etiqueta</item>
+        <item name="android:paddingHorizontal">@dimen/carta_margen</item>
+        <item name="android:insetLeft">@dimen/cero</item>
+        <item name="android:insetRight">@dimen/cero</item>
+    </style>
+
+    <style name="Dialekta.Opcion" parent="Widget.MaterialComponents.CompoundButton.RadioButton">
+        <item name="android:minHeight">@dimen/tacto</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textSize">@dimen/cuerpo</item>
+    </style>
+
+    <style name="Dialekta.Campo" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="android:layout_marginTop">@dimen/separacion</item>
+        <item name="boxCornerRadiusTopStart">14dp</item>
+        <item name="boxCornerRadiusTopEnd">14dp</item>
+        <item name="boxCornerRadiusBottomStart">14dp</item>
+        <item name="boxCornerRadiusBottomEnd">14dp</item>
+        <item name="boxStrokeWidth">2dp</item>
+        <item name="boxStrokeWidthFocused">2.5dp</item>
+    </style>
+
+    <style name="Dialekta.Tarjeta" parent="Widget.MaterialComponents.CardView">
+        <item name="cardBackgroundColor">@color/superficie</item>
+        <item name="cardCornerRadius">20dp</item>
+        <item name="cardElevation">4dp</item>
+        <item name="strokeColor">@color/borde</item>
+        <item name="strokeWidth">1.5dp</item>
+    </style>
+
+    <style name="Dialekta.Nota" parent="Dialekta.Cuerpo">
+        <item name="android:textSize">@dimen/nota</item>
+        <item name="android:textColor">@color/tenue</item>
+    </style>
+
+    <style name="Dialekta.Insignia" parent="Dialekta.Nota">
+        <item name="android:textColor">@color/verde</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:padding">8dp</item>
+        <item name="android:background">@drawable/bg_chip</item>
+    </style>
+
+    <style name="Dialekta.Texto" parent="Widget.MaterialComponents.Button.TextButton">
+        <item name="android:minHeight">@dimen/tacto</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">@dimen/nota</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <style name="Dialekta.Blanco" parent="Dialekta.Secundario">
+        <item name="backgroundTint">@color/superficie</item>
+        <item name="android:textColor">@color/tinta</item>
+        <item name="strokeColor">@color/borde</item>
+        <item name="strokeWidth">1.5dp</item>
+    </style>
+
+    <style name="Dialekta.Suave" parent="Dialekta.Secundario">
+        <item name="backgroundTint">@color/melocoton</item>
+        <item name="strokeWidth">@dimen/cero</item>
+        <item name="android:textColor">@color/tinta</item>
+    </style>
+
+    <style name="Dialekta.Verde" parent="Dialekta.Boton">
+        <item name="backgroundTint">@color/verde</item>
+    </style>
+
+    <style name="Dialekta.Icono" parent="Widget.MaterialComponents.Button.TextButton">
+        <item name="android:minWidth">@dimen/tacto</item>
+        <item name="android:minHeight">@dimen/tacto</item>
+        <item name="android:padding">@dimen/separacion</item>
+        <item name="iconPadding">@dimen/cero</item>
+        <item name="iconTint">@color/tinta</item>
+        <item name="android:insetTop">@dimen/cero</item>
+        <item name="android:insetBottom">@dimen/cero</item>
+    </style>
+
+    <style name="Dialekta.Audio" parent="Dialekta.Icono">
+        <item name="backgroundTint">@color/rojo_boton</item>
+        <item name="iconTint">@color/blanco</item>
+        <item name="cornerRadius">@dimen/avatar</item>
+        <item name="elevation">4dp</item>
+    </style>
+
+    <style name="Dialekta.Nodo" parent="Dialekta.Boton">
+        <item name="cornerRadius">@dimen/avatar</item>
+        <item name="android:minHeight">@dimen/nodo</item>
+        <item name="iconGravity">textStart</item>
+        <item name="iconTint">@color/blanco</item>
+        <item name="iconPadding">@dimen/cero</item>
+        <item name="android:padding">@dimen/tarjeta_pad</item>
+        <item name="elevation">6dp</item>
+    </style>
+
+    <style name="Dialekta.Circular" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+</resources>

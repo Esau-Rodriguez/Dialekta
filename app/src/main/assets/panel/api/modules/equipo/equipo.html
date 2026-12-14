@@ -1,0 +1,43 @@
+
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self' data:; font-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <script src="../../../assets/js/local.js"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Equipo administrador · Dialekta</title>
+  <link rel="icon" href="../../../assets/logo.png">
+  <link rel="stylesheet" href="../../../assets/css/base/ui.css">
+  <link rel="stylesheet" href="../../../assets/css/modules/equipo.css">
+  <script defer src="../../../assets/js/modules/equipo/equipo.js"></script>
+</head>
+<body>
+  <header class="team-head"><div><a class="team-brand" href="../../../index.html">Dialekta</a><a href="../../../index.html">Volver al panel</a></div></header>
+  <main class="team-main">
+    <h1>Equipo administrador</h1>
+    <p id="status" role="status" aria-live="polite">Cargando equipo…</p>
+    <section id="team" hidden>
+      <div class="team-bar"><p>Estas cuentas pueden administrar módulos y editar el equipo.</p><button id="add" class="team-primary">Añadir cuenta</button></div>
+      <label>Importar cuentas del respaldo<input id="import-accounts" type="file" accept="application/json,.json"></label>
+      <div id="people"></div>
+    </section>
+    <dialog id="editor" aria-labelledby="editor-title">
+      <form id="form">
+        <h2 id="editor-title">Añadir cuenta</h2>
+        <label>Nombre<input name="name" required maxlength="120" autocomplete="off"></label>
+        <label>Correo electrónico<input name="email" type="email" required maxlength="190" autocomplete="off"></label>
+        <label id="password-label">Contraseña<input name="password" type="password" minlength="8" autocomplete="new-password"></label>
+        <small id="password-help">Usa al menos 8 caracteres.</small>
+        <p id="error" role="alert"></p>
+        <div class="team-actions"><button type="button" id="cancel">Cancelar</button><button class="team-primary" type="submit">Guardar</button></div>
+      </form>
+    </dialog>
+    <dialog id="confirmation" aria-labelledby="delete-title">
+      <h2 id="delete-title">Eliminar cuenta</h2><p id="delete-message"></p>
+      <div class="team-actions"><button id="keep">Cancelar</button><button id="delete" class="team-danger">Eliminar</button></div>
+    </dialog>
+    <noscript>Activa JavaScript para administrar el equipo.</noscript>
+  </main>
+</body>
+</html>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/grafo_main"
+    app:startDestination="@id/principal">
+    <fragment android:id="@+id/principal" android:name="com.dialekta.app.ui.main.PrincipalFragment" />
+    <fragment android:id="@+id/perfil" android:name="com.dialekta.app.ui.main.PerfilFragment" />
+    <fragment android:id="@+id/editar_perfil" android:name="com.dialekta.app.ui.main.EditarPerfilFragment" />
+    <fragment android:id="@+id/informacion_modulo" android:name="com.dialekta.app.ui.main.InformacionModuloFragment" />
+</navigation>

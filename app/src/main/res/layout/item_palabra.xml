@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingTop="@dimen/separacion">
+    <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Dialekta.Tarjeta" app:cardBackgroundColor="@color/superficie" android:layout_marginTop="@dimen/separacion">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="@dimen/tarjeta_pad">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+                <LinearLayout android:layout_width="@dimen/cero" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical">
+                    <TextView android:id="@+id/tv_totonaco" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Dialekta.Subtitulo" />
+                    <TextView android:id="@+id/tv_espanol" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Dialekta.Cuerpo" android:layout_marginTop="@dimen/pequeno" />
+                    <TextView android:id="@+id/tv_clasificador" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Dialekta.Nota" android:layout_marginTop="@dimen/pequeno" />
+                </LinearLayout>
+                <com.google.android.material.button.MaterialButton android:id="@+id/btn_escuchar" android:layout_width="@dimen/tacto" android:layout_height="@dimen/tacto" style="@style/Dialekta.Audio" android:contentDescription="@string/desc_btn_escuchar" app:icon="@drawable/ic_audio" app:iconGravity="textStart" />
+            </LinearLayout>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+</LinearLayout>

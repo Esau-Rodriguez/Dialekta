@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@color/verde_claro" android:padding="@dimen/margen">
+    <View android:layout_width="@dimen/asa_ancho" android:layout_height="@dimen/asa_alto" android:layout_gravity="center" android:background="@color/verde" />
+    <TextView android:id="@+id/tv_retroalimentacion" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Dialekta.Subtitulo" android:layout_marginTop="@dimen/separacion" />
+    <TextView android:id="@+id/tv_detalle" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Dialekta.Nota" android:layout_marginTop="@dimen/separacion" />
+    <com.google.android.material.button.MaterialButton android:id="@+id/btn_continuar" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Dialekta.Boton" android:text="@string/btn_continuar" android:layout_marginTop="@dimen/separacion" />
+</LinearLayout>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="margen">16dp</dimen>
+    <dimen name="separacion">12dp</dimen>
+    <dimen name="pequeno">4dp</dimen>
+    <dimen name="tarjeta_pad">18dp</dimen>
+    <dimen name="radio">12dp</dimen>
+    <dimen name="tacto">48dp</dimen>
+    <dimen name="carta_alto">116dp</dimen>
+    <dimen name="carta_margen">4dp</dimen>
+    <dimen name="grosor">8dp</dimen>
+    <dimen name="trazo">1dp</dimen>
+    <dimen name="icono">24dp</dimen>
+    <dimen name="avatar">88dp</dimen>
+    <dimen name="titulo">24sp</dimen>
+    <dimen name="subtitulo">20sp</dimen>
+    <dimen name="cuerpo">16sp</dimen>
+    <dimen name="etiqueta">12sp</dimen>
+    <dimen name="nota">13sp</dimen>
+    <dimen name="cero">0dp</dimen>
+    <dimen name="nodo">76dp</dimen>
+    <dimen name="ruta_espacio">30dp</dimen>
+    <dimen name="ruta_desplazamiento">62dp</dimen>
+    <dimen name="respuesta_alto">96dp</dimen>
+    <dimen name="asa_ancho">48dp</dimen>
+    <dimen name="asa_alto">4dp</dimen>
+</resources>

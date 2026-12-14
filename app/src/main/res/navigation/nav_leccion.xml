@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/grafo_leccion" app:startDestination="@id/informacion">
+    <fragment android:id="@+id/informacion" android:name="com.dialekta.app.ui.leccion.InformacionFragment" />
+    <fragment android:id="@+id/memoria" android:name="com.dialekta.app.ui.leccion.MemoriaFragment" />
+    <fragment android:id="@+id/oracion" android:name="com.dialekta.app.ui.leccion.OracionFragment" />
+    <fragment android:id="@+id/audio" android:name="com.dialekta.app.ui.leccion.AudioFragment" />
+    <fragment android:id="@+id/significado" android:name="com.dialekta.app.ui.leccion.SignificadoFragment" />
+    <fragment android:id="@+id/resultado" android:name="com.dialekta.app.ui.leccion.ResultadoFragment" />
+</navigation>

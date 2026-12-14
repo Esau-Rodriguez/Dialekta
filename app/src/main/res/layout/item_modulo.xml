@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingTop="@dimen/separacion">
+    <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Dialekta.Tarjeta" app:cardBackgroundColor="@color/rojo" android:layout_marginTop="@dimen/separacion">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="@dimen/tarjeta_pad">
+            <TextView android:id="@+id/tv_categoria" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Dialekta.Etiqueta" android:textColor="@color/blanco" />
+            <TextView android:id="@+id/tv_titulo" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Dialekta.Subtitulo" android:textColor="@color/blanco" android:layout_marginTop="@dimen/pequeno" />
+            <TextView android:id="@+id/tv_descripcion" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Dialekta.Nota" android:textColor="@color/blanco" />
+            <com.google.android.material.progressindicator.LinearProgressIndicator android:layout_width="match_parent" android:layout_height="wrap_content" android:max="5" android:progress="3" app:indicatorColor="@color/blanco" app:trackColor="@color/rojo_oscuro" app:trackThickness="@dimen/grosor" android:layout_marginTop="@dimen/separacion" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <TextView android:id="@+id/tv_estado" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Dialekta.Nota" android:text="@string/tv_estado" android:background="@drawable/fondo_suave" android:padding="@dimen/tarjeta_pad" android:layout_marginTop="@dimen/separacion" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:id="@+id/lista_lecciones" android:layout_marginTop="@dimen/separacion" />
+</LinearLayout>

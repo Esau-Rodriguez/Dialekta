@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Paleta Gamificada en Tonos Verdes Oscuros (Emerald / Forest Green) -->
+    <color name="rojo">#2D6A4F</color>
+    <color name="rojo_boton">#40916C</color>
+    <color name="rojo_oscuro">#1B4332</color>
+    <color name="verde">#2D6A4F</color>
+    <color name="fondo">#F4F9F4</color>
+    <color name="superficie">#FFFFFF</color>
+    <color name="tinta">#081C15</color>
+    <color name="tinta_secundaria">#2D6A4F</color>
+    <color name="tenue">#6B705C</color>
+    <color name="borde">#B7E4C7</color>
+    <color name="gris">#4A5759</color>
+    <color name="gris_fondo">#E8F5E9</color>
+    <color name="blanco">#FFFFFF</color>
+    <color name="verde_claro">#D8F3DC</color>
+    <color name="melocoton">#E8F5E9</color>
+    <color name="dorado">#D4A373</color>
+    <color name="primario">#2D6A4F</color>
+    <color name="chip_fondo">#E8F5E9</color>
+</resources>

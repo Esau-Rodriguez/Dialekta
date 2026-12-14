@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/grafo_auth"
+    app:startDestination="@id/inicio">
+    <fragment android:id="@+id/inicio" android:name="com.dialekta.app.ui.auth.InicioFragment" />
+    <fragment android:id="@+id/login" android:name="com.dialekta.app.ui.auth.LoginFragment" />
+    <fragment android:id="@+id/registro" android:name="com.dialekta.app.ui.auth.RegistroFragment" />
+    <fragment android:id="@+id/recuperar_password" android:name="com.dialekta.app.ui.auth.RecuperarPasswordFragment" />
+</navigation>
