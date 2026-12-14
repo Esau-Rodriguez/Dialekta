@@ -9,4 +9,3 @@
     <com.google.android.material.bottomnavigation.BottomNavigationView android:id="@+id/nav_inferior" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@color/superficie" app:labelVisibilityMode="labeled" app:menu="@menu/menu_inferior" />
 </LinearLayout>
 
-<!-- Adaptacion responsive del menu de navegacion -->

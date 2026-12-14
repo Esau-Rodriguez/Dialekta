@@ -3,4 +3,3 @@
     <androidx.fragment.app.FragmentContainerView android:id="@+id/nav_auth" android:layout_width="match_parent" android:layout_height="match_parent" android:name="androidx.navigation.fragment.NavHostFragment" app:defaultNavHost="true" app:navGraph="@navigation/nav_auth" />
 </LinearLayout>
 
-<!-- Mejora de margenes en contenedor principal -->
