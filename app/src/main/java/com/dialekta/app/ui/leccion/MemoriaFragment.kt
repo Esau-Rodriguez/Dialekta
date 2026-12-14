@@ -153,3 +153,5 @@ class MemoriaFragment : Fragment(R.layout.fragment_memoria) {
         }
     }
 }
+
+// Animaciones de volteo de cartas
