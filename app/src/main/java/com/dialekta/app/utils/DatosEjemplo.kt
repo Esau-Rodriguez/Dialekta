@@ -116,3 +116,4 @@ object DatosEjemplo {
         ejercicios.firstOrNull { it.tipo.equals(tipo, ignoreCase = true) && it.leccion_id == leccionId }
             ?: ejercicios.first { it.leccion_id == leccionId }
 }
+// Archivo actualizado por Adiel en rama adiel 
