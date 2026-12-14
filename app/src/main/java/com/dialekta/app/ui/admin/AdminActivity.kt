@@ -178,3 +178,5 @@ class AdminActivity : AppCompatActivity() {
         }
     }
 }
+
+// Limpieza de WebView a vistas nativas
