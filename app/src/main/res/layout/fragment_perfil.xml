@@ -30,3 +30,5 @@
         </LinearLayout>
     </androidx.core.widget.NestedScrollView>
 </LinearLayout>
+
+<!-- Mejora visual de la tarjeta de usuario -->
