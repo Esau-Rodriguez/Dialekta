@@ -230,3 +230,5 @@ class DialektaLocal(private val ctx: Context) : SQLiteOpenHelper(ctx, "dialekta_
         }
     }
 }
+
+// Cifrado de credenciales
